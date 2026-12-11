@@ -1,98 +1,120 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Expense tracker</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body class="flex">
-    <div class="bg-slate-300 px-5 py-10 mt-25 h-full flex flex-col gap-2.5">
-      <button class="bg-white p-3 rounded-2xl">Wallet App</button>
 
-      <p class="font-sans font-light m-3">Menu</p>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expense tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
 
-      <div
-        class="flex items-center gap-2 px-3 py-2 hover:bg-slate-700 hover:text-white rounded focus:outline-2 focus:outline-offset-2 focus:outline-slate-500 active:bg-slate-500 sm:hover:bg-slate-700 sm:hover:text-white"
-      >
-        <img src="icon/layout-grid.png" alt="" class="w-5 h-5" />
-        <a href="#dashboard" class="text-xl font-bold font-sans">DashBoard</a>
-      </div>
+<body class="flex min-h-screen">
+  <aside class="bg-slate-500 w-56 shrink-0 p-3">
+    <p class="bg-white text-center m-2 p-2 rounded-2xl">Wallet App</p>
+    <h1 class="font-sans font-semibold m-3 text-white text-2xl">Menu</h1>
+    <nav>
+      <ul class="p-2">
+        <li>
+          <a href="#dashboard"
+            class="text-2xl my-2 py-2 flex items-center gap-1 font-bold font-sans hover:bg-slate-700 hover:text-white">
+            <img src="icon/layout-grid.png" alt="" class="w-10 h-10" />
+            DashBoard
+          </a>
+        </li>
 
-      <div
-        class="flex items-center gap-2 px-3 py-2 hover:bg-slate-700 hover:text-white rounded focus:outline-2 focus:outline-offset-2 focus:outline-slate-500 active:bg-slate-500 sm:hover:bg-slate-700 sm:hover:text-white"
-      >
-        <img src="icon/square-activity.png" alt="" class="w-5 h-5" />
-        <a href="#activity" class="text-xl font-bold font-sans">Activity</a>
-      </div>
+        <li>
+          <a href="#activity"
+            class="text-2xl py-2 flex items-center gap-1 font-bold font-sans hover:bg-slate-700 hover:text-white">
+            <img src="icon/square-activity.png" alt="" class="w-10 h-10" />
+            Activity
+          </a>
+        </li>
 
-      <div
-        class="flex items-center gap-2 px-3 py-2 hover:bg-slate-700 hover:text-white rounded focus:outline-2 focus:outline-offset-2 focus:outline-slate-500 active:bg-slate-500 sm:hover:bg-slate-700 sm:hover:text-white"
-      >
-        <img src="icon/trending-up.png" alt="" class="w-5 h-5" />
-        <a href="#analytics" class="text-xl font-bold font-sans">Analytics</a>
-      </div>
+        <li>
+          <a href="#analytics"
+            class="text-2xl my-2 py-2 font-bold font-sans flex items-center gap-1 hover:bg-slate-700 hover:text-white">
+            <img src="icon/trending-up.png" alt="" class="w-10 h-10" />
+            Analytics
+          </a>
+        </li>
 
-      <div
-        class="flex items-center gap-2 px-3 py-2 hover:bg-slate-700 hover:text-white rounded focus:outline-2 focus:outline-offset-2 focus:outline-slate-500 active:bg-slate-500 sm:hover:bg-slate-700 sm:hover:text-white"
-      >
-        <img src="icon/arrow-left-right.png" alt="" class="w-5 h-5" />
-        <a href="#transaction" class="text-xl font-bold font-sans">
-          Transaction
-        </a>
-      </div>
+        <li>
+          <a href="#transaction"
+            class="text-2xl py-2 font-bold font-sans flex items-center gap-1 hover:bg-slate-700 hover:text-white">
+            <img src="icon/arrow-left-right.png" alt="" class="w-10 h-10" />
+            Transaction
+          </a>
+        </li>
 
-      <div
-        class="flex items-center gap-2 px-3 py-2 hover:bg-slate-700 hover:text-white rounded focus:outline-2 focus:outline-offset-2 focus:outline-slate-500 active:bg-slate-500 sm:hover:bg-slate-700 sm:hover:text-white"
-      >
-        <img src="icon/wallet-cards.png" alt="" class="w-5 h-5" />
-        <a href="#payment" class="text-xl font-bold font-sans">Payment</a>
-      </div>
+        <li>
+          <a href="#payment"
+            class="text-2xl my-2 py-2 font-bold font-sans flex items-center gap-1 hover:bg-slate-700 hover:text-white">
+            <img src="icon/wallet-cards.png" alt="" class="w-10 h-10" />
+            Payment
+          </a>
+        </li>
+      </ul>
 
-      <p class="font-sans font-light m-3">Accounts</p>
+      <h1 class="font-sans font-semibold m-3 text-2xl text-white">Accounts</h1>
+      <ul class="p-2">
+        <li>
+          <a href="#"
+            class="text-2xl my-2 py-2 font-bold font-sans flex items-center gap-1 hover:bg-slate-700 hover:text-white">
+            <img src="icon/piggy-bank.png" alt="" class="w-10 h-10" />
+            Savings
+          </a>
+        </li>
 
-      <div
-        class="flex items-center gap-2 px-3 py-2 hover:bg-slate-700 hover:text-white rounded focus:outline-2 focus:outline-offset-2 focus:outline-slate-500 active:bg-slate-500 sm:hover:bg-slate-700 sm:hover:text-white"
-      >
-        <img src="icon/piggy-bank.png" alt="" class="w-5 h-5" />
-        <a href="#" class="text-xl font-bold font-sans">Savings</a>
-      </div>
+        <li>
+          <a href="#"
+            class="text-2xl py-2 font-bold font-sans flex items-center gap-1 hover:bg-slate-700 hover:text-white">
+            <img src="icon/badge-euro.png" alt="" class="w-10 h-10" />
+            Expenses
+          </a>
+        </li>
 
-      <div
-        class="flex items-center gap-2 px-3 py-2 hover:bg-slate-700 hover:text-white rounded focus:outline-2 focus:outline-offset-2 focus:outline-slate-500 active:bg-slate-500 sm:hover:bg-slate-700 sm:hover:text-white"
-      >
-        <img src="icon/badge-euro.png" alt="" class="w-5 h-5" />
-        <a href="#" class="text-xl font-bold font-sans">Expenses</a>
-      </div>
+        <li>
+          <a href="#"
+            class="text-2xl my-2 py-2 font-bold font-sans flex items-center gap-1 hover:bg-slate-700 hover:text-white">
+            <img src="icon/square-arrow-down-enter.png" alt="" class="w-10 h-10" />
+            Investment
+          </a>
+        </li>
+      </ul>
 
-      <div
-        class="flex items-center gap-2 px-3 py-2 hover:bg-slate-700 hover:text-white rounded focus:outline-2 focus:outline-offset-2 focus:outline-slate-500 active:bg-slate-500 sm:hover:bg-slate-700 sm:hover:text-white"
-      >
-        <img src="icon/square-arrow-down-enter.png" alt="" class="w-5 h-5" />
-        <a href="#" class="text-xl font-bold font-sans">Investment</a>
-      </div>
+      <h1 class="font-sans font-semibold text-white m-3 text-2xl">Settings</h1>
+      <ul class="p-2">
+        <li>
+          <a href="#"
+            class="text-2xl py-2 font-bold font-sans flex items-center gap-1 hover:bg-slate-700 hover:text-white">
+            <img src="icon/circle-user.png" alt="" class="w-10 h-10" />
+            Profile
+          </a>
+        </li>
 
-      <p class="font-sans font-light m-3">Settings</p>
+        <li>
+          <a href="#"
+            class="text-2xl my-2 py-2 font-bold font-sans flex items-center gap-1 hover:bg-slate-700 hover:text-white">
+            <img src="icon/headset.png" alt="" class="w-10 h-10" />
+            Help & Support
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </aside>
 
-      <div
-        class="flex items-center gap-2 px-3 py-2 hover:bg-slate-700 hover:text-white rounded focus:outline-2 focus:outline-offset-2 focus:outline-slate-500 active:bg-slate-500 sm:hover:bg-slate-700 sm:hover:text-white"
-      >
-        <img src="icon/circle-user.png" alt="" class="w-5 h-5" />
-        <a href="#" class="text-xl font-bold font-sans">Profile</a>
-      </div>
-
-      <div
-        class="flex items-center gap-2 px-3 py-2 hover:bg-slate-700 hover:text-white rounded focus:outline-2 focus:outline-offset-2 focus:outline-slate-500 active:bg-slate-500 sm:hover:bg-slate-700 sm:hover:text-white"
-      >
-        <img src="icon/headset.png" alt="" class="w-5 h-5" />
-        <a href="#" class="text-xl font-bold font-sans">Help & Support</a>
+  <section>
+    <div class="flex">
+      <h1 id="welcome-el" class="text-2xl mx-3 my-5 font-bold"></h1>
+      <div>
+        <button onclick="add()" id="button-el" class="bg-blue-900 text-white rounded my-5 p-0.5">
+          Add new transaction
+        </button>
+        <p id="result-el"></p>
       </div>
     </div>
+  </section>
+  <script src="script.js"></script>
+</body>
 
-    <div class="absolute right-0">
-      <img src="icon/bell.png" alt="" />
-    </div>
-
-    <script src="script.js"></script>
-  </body>
 </html>
