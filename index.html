@@ -9,8 +9,12 @@
 </head>
 
 <body class="flex min-h-screen">
-  <aside id="right" class="bg-slate-500 p-3 ">
 
+  <aside id="sidebar-el" class="bg-slate-500 p-3 hidden md:block fixed top-0 inset-y-0 z-40 translate-x-0">
+    <!--sidebar-->
+    <header>
+      <button id="exit-el" class="md:hidden"><img src="icon/x.png" alt="Exit button" class="m-2"></button>
+    </header>
     <p class="bg-white text-center m-2 p-2 rounded-2xl">Wallet App</p>
     <h1 class="font-sans font-semibold m-3 text-white text-2xl">Menu</h1>
     <nav>
@@ -103,18 +107,15 @@
       </ul>
     </nav>
   </aside>
-  </div>
-  <section>
-    <div class="flex">
-      <h1 id="welcome-el" class="text-2xl mx-3 my-5 font-bold"></h1>
-      <div>
-        <button onclick="add()" id="button-el" class="bg-blue-900 text-white rounded my-5 p-0.5">
-          Add new transaction
-        </button>
-        <p id="result-el"></p>
-      </div>
-    </div>
-  </section>
+
+  <main>
+    <header>
+      <!--Hamburger menu-->
+      <button type="button" id="menu-el" aria-label="toggle sidebar"><img src="icon/menu.png" alt=""
+          class="m-5 hover:bg-slate-600 active:bg-slate-700 focus:bg-slate-600 visited:bg-sky-800"></button>
+    </header>
+    <!--Main dashboard content-->
+  </main>
   <script src="script.js"></script>
 </body>
 

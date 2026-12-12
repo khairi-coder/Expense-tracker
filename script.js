@@ -1,3 +1,10 @@
-let welcome = "Welcome back, khairi";
-let welcomeEl = document.getElementById("welcome-el");
-welcomeEl.textContent = `${welcome}`;
+const menuEl = document.getElementById("menu-el");
+const sidebarEl = document.getElementById("sidebar-el");
+const exitEl = document.getElementById("exit-el");
+menuEl.addEventListener("click", function () {
+  sidebarEl.classList.toggle("hidden");
+});
+
+exitEl.addEventListener("click", function () {
+  sidebarEl.classList.toggle("hidden");
+});
