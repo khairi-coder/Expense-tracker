@@ -2,6 +2,7 @@ const menuEl = document.getElementById("menu-el");
 const sidebarEl = document.getElementById("sidebar-el");
 const exitEl = document.getElementById("exit-el");
 menuEl.addEventListener("click", function () {
+  console.log("hambuger-clicked");
   sidebarEl.classList.toggle("hidden");
 });
 
