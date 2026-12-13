@@ -1,14 +1,123 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calculator</title>
-  <link rel="stylesheet" crossorigin href="/New-Calculator/assets/index-BxcdD-b8.css">
-</head>
-<body class="bg-amber-700">
-    
 
-    <script src="script.js"></script>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expense tracker</title>
+  <script type="module" crossorigin src="/assets/index-BXvFkui8.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BfXxBR5r.css">
+</head>
+
+<body class="flex min-h-screen">
+
+  <aside id="sidebar-el" class="bg-slate-500 p-3 hidden md:block fixed top-0 inset-y-0 z-40 translate-x-0">
+    <!--sidebar-->
+    <header>
+      <button id="exit-el" class="md:hidden"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAABYklEQVR4AezUvUoEQRAEYDU3FiNBA80VBBFNxSfWTEQF0RfwB8FIfAURtL7jVhx2ZvdA5JI7urZnu6ur9nphV5b++bcwGF3wXFa0nMe6DO6CtWAscO5Dugh60foHq2HuBdfBetAKPZzdEMwklVEz+ArlJHgJtoKrwFMmFaGmh4N7WnSnNzUDrfdcDgKDm8k3AcGkSTir6eHgmpk0f19aBjgGDBIgRJAwOKvp4eCa6WHIANkgAUIEb1MEZzU9nJTrMWZgigCh19xsTOGsppdSO2YxaE/P0JnFoNu5p/fk4Ow96A3ajBkQINTtfD9qYP9qejgp12PIwCABQgS7ndu7s5oeDm7VoWVgwCABQgQJdyLOano4uGa6/k+uGfgWnYdh8Cn5MCCYVISa3nOquGfJvagZIH3m8hAcB29BK/SO0nwMPoJe1Ax8i3zodsImkDQYONthePlJZdQMSsYf7xYGowv8BgAA//989vAPAAAABklEQVQDALQzRDHHlGNRAAAAAElFTkSuQmCC" alt="Exit button" class="m-2"></button>
+    </header>
+    <p class="bg-white text-center m-2 p-2 rounded-2xl">Wallet App</p>
+    <h1 class="font-sans font-semibold m-3 text-white text-2xl">Menu</h1>
+    <nav>
+      <ul class="p-2">
+        <li>
+          <a href="#dashboard"
+            class="text-2xl my-2 py-2 flex items-center gap-1 font-bold font-sans hover:bg-slate-700 hover:text-white">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAABD0lEQVR4AeyU0Q3CMAxEAzvAfkzBDEzBfjAE3LNwdVhVE6GWr6K4sd85MQ0xx7bx568FLnqZh+w1Y3B0STHwYd1cf4Oblp5kcwOOnho+LGOf4ejBvAAC8KBHNaGWuvs1j9j15gUQVre9QPdI/Yien+y5q4eUuvvdXC9w1UrfROE04OgJ8GEZ+wxHD+YF7iJnGVetGhxdcgx8WM0jhqNHohcIsPbDCwy3v77EcK4XoL29W7XPNODoCfBhGfsMRw/mBRCAnGM1eOru1zxi1/e/Ck5j2fw3WM78UfUCdCDbdNtfScO5XoD2zoXa42vA0RPiwzL2GY4ezAvQ3rQ5V60aHD0W6YEPq3nEcHSlte2v6RsAAP//LfG9/gAAAAZJREFUAwCz+1Ax61FLRQAAAABJRU5ErkJggg==" alt="" class="w-10 h-10" />
+            DashBoard
+          </a>
+        </li>
+
+        <li>
+          <a href="#activity"
+            class="text-2xl py-2 flex items-center gap-1 font-bold font-sans hover:bg-slate-700 hover:text-white">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAABZUlEQVR4AbyUu0oEQRREWxMTH+AXGJv6CAxEAyMxMREEMRQUP8ZA0dhAM8HAVMzER2zoJ4gaCYKempkrd9bdme5mH1T1vdPdVUXvbs9oGPBn6AHHHOgD/mRSWnkgL+FPoIV9pidgLqSVh7wKDx+wU8yEsEgdyaS0SIN5BR+gdC0+asikac2rFtDmecuGO5gEf4Im4RKLK3AZzsBoxAbsOcd517e2MQFTuGxBw5w1MTUmYBejMWjoW4B+VF24o8p5u6oWcM2z1kXt5fE/Yk4g1RXDBXyD01BhG1TDtzWdtSlglc124TbphWcN8AwKhwzas0btiqaAbgILGGfxC57DRuQGyPSS4R02IjXgybmdur5nmxrwitMLvIH3sBWpATKcZViHUfABn5Vioao5xbTmVXub2j/iAWddnhxKizyYVy3ggJUT+JdOnwpp5SGvQuu/Ik1oYZJGlyeH0soDixKdAeVsH8dfAAAA//9lAJBdAAAABklEQVQDAI9ySTEkSIVLAAAAAElFTkSuQmCC" alt="" class="w-10 h-10" />
+            Activity
+          </a>
+        </li>
+
+        <li>
+          <a href="#analytics"
+            class="text-2xl my-2 py-2 font-bold font-sans flex items-center gap-1 hover:bg-slate-700 hover:text-white">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAABSklEQVR4AeyUS2oCURBFO1lBRvlMEwIZJZOMQr6DbCabCLgHFyMIIn7mOhM/U3XkBgQ9R+yHv+6mwZ611LW67q16Va9svIwK/pQNMhdcrqjBjlYJWMBHRa7o6hwNfjjkYotb/ATsWdYNbsj+A9cgze4QW+AeDEGwtAYeblGV7DYwxh2ZfBP2EXj4Bz5YUoN4IotM1ttM3jiGsby6h38hzEGwUw2cyIktcqcvZOuN5dWhIr2xvLqTTxV2cdjAoi4J7tKiN577QG8sr/4MpzeWV9+d3JXVydl7Tb1uB9KiMf4dxEV6Y3n1HpreWF4dKtg3T78gNHByuz5AustT1/X68iNytKQ8tQBX5Htcg3GXFvlDeRjUkcnb5B/lExjjks0Gqku+BiDtcOSNzfiuAD0u3Wzgf8kraU8gcyJycpkNchXkTS4bZG6s8BWtAQAA//+Tx+UiAAAABklEQVQDAHdyQjGEbmLIAAAAAElFTkSuQmCC" alt="" class="w-10 h-10" />
+            Analytics
+          </a>
+        </li>
+
+        <li>
+          <a href="#transaction"
+            class="text-2xl py-2 font-bold font-sans flex items-center gap-1 hover:bg-slate-700 hover:text-white">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAABUElEQVR4AcSTsU7DMBCGDTs7zDDADIIJmBEPDCOCDXgAEDDTZ6gqtd9XyVbiJmljt2p1f+7qxP/v890dhh3/9ipwTHKf4AUUW18GJzC+gUtwBIqtS8CTv8J4Bn7BIyi2XEByTx7Jb2GegGJrChzA8gckxwX9P8F8JN75PllTIC1uM2gKeNJTyL13XNBbbDMbg2s3RzQFXPO+vXfJvSLrYV18V4RcQBJF7giiyBNxsXUJSGZxFfnmzxQUW5+AhIqcE9yALrMuzssHL3uvcUiAfWvNKb/iK2tlQxC2rUbArnuALtbKbFYyqRGAO9gQg12XCziFnmwMrJUtraDejIyXyAWWi9t85AJOod0xBhY3nlpvFumMuUB6sWFgUe0gSSW3HtYlba8RMMtnmCT/wTuYLXLWQo2A+2c8vsA9sNi4ttUI2GkO2QWUneSsV2cgxyAWAAAA//+sKzVIAAAABklEQVQDAF2uSTEshjgNAAAAAElFTkSuQmCC" alt="" class="w-10 h-10" />
+            Transaction
+          </a>
+        </li>
+
+        <li>
+          <a href="#payment"
+            class="text-2xl my-2 py-2 font-bold font-sans flex items-center gap-1 hover:bg-slate-700 hover:text-white">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAABZElEQVR4AdyTsS4FQRSGDwkdhU6ovAPvoKcktEQkajpKiQIlQcsLeASeQUmnoST4/tk9d2c3Y3N3XLe4N+efc/ac+f//zmR33P75N3SDMw70Br4zIa40oBcRn0CDLdpTIDfElYa0gkZssBY6ZkvksUyIC9Vcy2IDuWv4qCUTznWtmoFr5t6/81wn5PgEoTHoJWWQe//Oq/3HlEFtw18fUgZ+l8pPGPTeCOpmbNDQHu110KoiZVBNzRZ4uAbroBmbNC6B9pDSkTLwu5yEcgQUVyy7YAbMgj1wARSHLBPAeZRVpAx8+kGxD3bAFzgBr+AFHAP1NDug/gTJaDNwwinFMrgDEn8m3wL1NKP8PfoxEPueZQXMgXmwCtQjtUe/Bu0qLdPRMngvT7pY5pzkXNey+IpuSsUHsn+VXbO40M21agbbTM5Bz526a4grDWkFbnwCNTSYpvCvsmsWVxpIFNE0KLoDXH8AAAD//wfouiwAAAAGSURBVAMA1WBcMajv+4cAAAAASUVORK5CYII=" alt="" class="w-10 h-10" />
+            Payment
+          </a>
+        </li>
+      </ul>
+
+      <h1 class="font-sans font-semibold m-3 text-2xl text-white">Accounts</h1>
+      <ul class="p-2">
+        <li>
+          <a href="#"
+            class="text-2xl my-2 py-2 font-bold font-sans flex items-center gap-1 hover:bg-slate-700 hover:text-white">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAB/UlEQVR4AcyUTShtURTHt1ev96bvvXrvhanyMZWiiEJCSmGizExFUQZEGYmBsWRgYEJRBhTCSIligJSRJIWQoQG//3HX7l7OOZduiv6/tdZea5+znP1xv7lP/vvyDWpZgDk4hw14o0y+oJO3LUML5EAlvFG6Br94YgRW4Rqekpgk1vM9+EhpQlSxkcIRDEA1/IFk3TJohgkw/bTAfFSDeiYswX+QL8bra7Lwxm/iRZB2ZGAGVMe9yBpog4SyetG0AhiFJtiDO4iSvuSKYitUgJc10AYJFTow/2AF+uE9umBSL0gNMoY10AYqp+5lCmAM0klLs5uYtJnwfXjtnU6XswbrJKUtTBtIBzIf4Iy51qSAeBh8g24Gs6B1xAW6CWy8KaGsA4ALVIW1TS4i9g0uGbTDX9CtxLlcmUyxJUp+z3ZiUJ7w73X6z3WzdRn1zKFMXINxJuiLcGn1gxm6cHV46RgzCH6JFBtTBDod2Xi7SISx2qfaBZJOYSHBAoQ2eKCgX0n9FJQSm3TC9PmGXUzV8zGPUAO2xIQutIEK9xjdaJyX7ogfENjFJAz0HbsGKQrbg5QJIYOskFxkKq5BcAp40paE0FlON1Xj5JrllPfENdBNPPUznTshVg7nhjCva8qRTlVcg3mm5oGWRGgjlSPl5KNqqnviGvhJmQSf3uAZAAD//+73xGwAAAAGSURBVAMAGk5VMWXQ1XQAAAAASUVORK5CYII=" alt="" class="w-10 h-10" />
+            Savings
+          </a>
+        </li>
+
+        <li>
+          <a href="#"
+            class="text-2xl py-2 font-bold font-sans flex items-center gap-1 hover:bg-slate-700 hover:text-white">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAC60lEQVR4AbSWWahOURTHzzWkxIM5XkQkQx6QB0mGZyRTxgwhQshQQhSRWVKGkIwJZXpQhpAHc5KQIU/m4cFQZPr9vnv2aX/n3u79unVv/99ea+29z1nn7LP2/m6dpJb/Sk0wnuc4A69TTmNHQ7WqKkFrru4DK+AgDAb7ZAj+MVgKzrEPt6IqS9CcaZfBp72BXQVqOk2LlNlYtYbGOc69iN8MipRP0JDRWzAA/sBduAozYQ98TNmBNYljzvlLPAi81nvgliufwKdtx9Bj6AC9oD/shLxM4phzOjL4FNrDSsiUTzCBkd8wEl5BqXrJRK/xrcfhZ4oT1KO3FTyBRxBrCoFL8RX7CU5BP4j1kOAZeI8ybEFxAtfUzl82Efvw90IPaARNYRhcgVkQy2vr0uE3wyRJSDCKaAuojTYpluNk/G8wF3w6K2UB/j+wijCZNqSe32eofkjg+hnPozkKQcb6c2i2w3v4DD5Mb6wbEJPpEN5iUMNtQgLL0tgNpRVLLvTvp8MnFvsJk3s05yGvE2lHX21I8NMAQoxbY/kQXlxmE254zQDGQpBLcD0N/A5eIPbb3ZMmX0l0JeGMKtwzJFjNyHfYBnEdbyVWrr8fuSWBVTQfexM89DCZ3EfriLzXWmxWRdb9GDtgEQRZ7wcILE+Tv8N3H2zG+jbLsLEWpoFv4X7KEth/3wbqQ6xJBFPBj2q5WkUniT0mLEfcTA1Sz01ZcMMSGbjNtZ4rnXQi3GyueWP63AcjsOH74BbUjdbzC5OEexW9wVtGLoBv4BO2xS9VHpDHmewuPof9AAXFb2B5uXE8uLoy+gLuwCXwtwBTpBlEjjnnOX5n8JqJ2ExxAjs977vjbAIrwWUZiL8LdoNjXbD6HuGOOcdDcD39jn/BZsoncMAbWw1NCKz55Vg1jeYBWHH6uIljzrF0l9DxA4pUWYIwwV+p2wTuEZfuLP6bFP8BcL845hznMlRRVSWIZx8m8GRtgxVPyiP41eo/AAAA//8p+keXAAAABklEQVQDAMk6kjGGckIGAAAAAElFTkSuQmCC" alt="" class="w-10 h-10" />
+            Expenses
+          </a>
+        </li>
+
+        <li>
+          <a href="#"
+            class="text-2xl my-2 py-2 font-bold font-sans flex items-center gap-1 hover:bg-slate-700 hover:text-white">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAABcklEQVR4AeyVSy4FQRSG65oZGBGPuR1g6BUMxBJEbMFSrMHAKojXDDtgjrAAA8H3VbqoTvpxb+dyJ7fz/+f8darOOalKV/dE+OPnXxvMs5kT+Ay/Ml6gE24REhdxhc3XmmsNazEVQr6DYyIHcA7m+MgGK2iJi/iM9teYaw1rxWjeYDtGQljH9zLuoOuwyUS+doOx2NLIvMG0AXgNu8IjM3dGI/MGjofOkTbwbD2uO7b181agE4zdM7iEtWjbwRSZy/AGLsAEtbElAq7BVaOpge/3LmmPcBG6G1yE2phzezFSY5oamOLFWUVYyILICLUx51wTg1WmrYE5FlhDWBAX8YA15hyyHv00MPsJY8F3vPQyGmPYjH4bWMWCkwipRrZjkAbt1SpWjBtUHEo5lB/RWzHl21LIgV36TKdapR/OeVHOT663uAvPihrJlxocMXkKX2FXvJDoL9NayFBq4K3cJzoLex3pF/aQXBvhQqlBDAzbfAMAAP//vvnDXQAAAAZJREFUAwBcoEcxACdf7AAAAABJRU5ErkJggg==" alt="" class="w-10 h-10" />
+            Investment
+          </a>
+        </li>
+      </ul>
+
+      <h1 class="font-sans font-semibold text-white m-3 text-2xl">Settings</h1>
+      <ul class="p-2">
+        <li>
+          <a href="#"
+            class="text-2xl py-2 font-bold font-sans flex items-center gap-1 hover:bg-slate-700 hover:text-white">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAACpElEQVR4AbSVy6tOYRTGt9uAqWu5FEMjRRkgymVCKGYu5R9goCjKQBlQCv+AcplRiAkjZEYZGVIuRZgycP391llrn/193z7nDE7ntJ691vustZ717v3td5/ZzQz/TTVgIfOPg4fgI/idMJYzZw10v0024AItX8BVsBssB3MSxnLmrLGW1Kj1DVhL2UtwBih4H38ErAHzwFxgLGfOGmvtsZf0uA0PsOAx6fXgFdgG9oNb4B3wEf3BG8uZs8Zae+xVg5IxGx5wA9rbd2cbiZ+Cqcwaa+2xV422pzvA5+gu3M0BKtwpLkxegR+shLEcyzBr7bFXXq1I1ADfhNPBNM1JvA24MBueE+0F8xPGcuagwuyx14VaajY14BCsP5Y785ZZtnaOSOHr+MUJYzlzUK3Zq4ZaarYDdmXJnfRdtzMXp/DfEsaETeWMC6URmnUH6zL7Iv10XGmEZg1Ylorv03fdk1xcwi9KGBM2lTMufMggNGtAcs2sCjr+PPFPcAx8TRjLmYMasH/dVQ34nOTK9F3nq7cF4gFQVBjLmYMesFW5Cs0a8DrJTemHnUL7IBckjOVYjlhphGYN8IhbedDLNFEaoVkDbiPqQXFnW4k1fySPvbfqc+2DOWustcdeNdRSsz0H38leBNplLh6UK3i/mEvxE5k5a6y1x15r1VKzHSB5lovP1eN/l3gH0NyVb1cf/JJas52LPfaqoRZUMzBA4iiXT8DbjG8J8TMwkflpMOf5sMdeNeQC9RvEgssb4BF3F4Rh97geBquBj8F/OMZy5qDD7LFXjSC8DA+Qs2ADgUf+L96d3cS/Bf7D+YU3ljPnj+9d2mMv6XHrG1DZzQRLwAnwCHj7vh3CWM6cX1h/J0pGbbIBVvsmXCPYA1YAH48wljNnDal++w8AAP//Z7Ag7AAAAAZJREFUAwAf2I8x0EfMkQAAAABJRU5ErkJggg==" alt="" class="w-10 h-10" />
+            Profile
+          </a>
+        </li>
+
+        <li>
+          <a href="#"
+            class="text-2xl my-2 py-2 font-bold font-sans flex items-center gap-1 hover:bg-slate-700 hover:text-white">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAACE0lEQVR4AbyUyyttURzHz310697Zrfuu2+0+Znd4u90HeaQMSP4AYaC8MjCSohRKIiGhmKCUmcSMhIGEgaIYmIr4Fzw+391ax9r7rH04pzj9Puv327/H+p219lr7aeKBf3c1eEb/cuiGJTg1LKK7oAzSzpEu+I3iTZiHNiiB94ZSdDsswAZ8Aa/ENagnex9+g5o0oAvgrUF2I/YW/IcDqIEU8TVQ4RiZz6EFcmEc1uDCIFs5mrwV3wuYhDoISbTBd6L9cAkq7kNfQZwo1kswB1QzgP4KSXEbyJ4j8hI6YAfuK9skdsIrmIEnEIgmDQwG/eNf6F3ogUxFJ22PIq3mDzoQt8HfwJNIjKC1dFRGoppRU/HP6ISvwaENZqFtrbeBdepYXjO5LtU0+gPEiWLKUa5qdLqUa3cjtIJPijjoUlXyPAhxophylOvmfLYP7hZZn06A0GWSr0hDDMXGn49WjcC8FV8DG7XLfWMdHv3a+NaNTlHpGqQkZ+N41Ab6zuhP5mkAu/fWjytFbCxak0x0V7BivNp7Hbll82y1eQypuJpkktugGe8snIPkjEFnXH5Mryjm1thaq0P3QJelgmnegY6bLlE1thqhvBKtaTJZ+p4FpruCwJHl8JG6KhgGiT750qEVBI47hlXiej9RTvBPge6Mts2+m4wbMIdXjvFOwE8YgqRkukWFVOr9RPmBvxaOICQ3AAAA//8WeeMqAAAABklEQVQDAOBtXjFV9ALFAAAAAElFTkSuQmCC" alt="" class="w-10 h-10" />
+            Help & Support
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main>
+    <header>
+      <!--Hamburger menu-->
+      <button type="button" id="menu-el" aria-label="toggle sidebar" class="cursor-pointer touch-manipulation"><img
+          src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAY0lEQVR4AeyUwQoAIAhDq4/q/8/9VCk7tYuEdluokNUG8mi0z0sG4YB5RMte7GS6hkkg2ADdwsoG07R7Ml3DJBBsgG5hlUE4TB6RIyZMhWkIznWBKboOKzZsIEz9Jxamb2wdAAAA//9rtaUwAAAABklEQVQDAFN5NjHsOAmyAAAAAElFTkSuQmCC" alt=""
+          class="m-5 hover:bg-slate-600 active:bg-slate-700 focus:bg-slate-600 visited:bg-sky-800"></button>
+    </header>
+    <!--Main dashboard content-->
+  </main>
 </body>
+
 </html>
