@@ -8,3 +8,6 @@ menuEl.addEventListener("click", function () {
 exitEl.addEventListener("click", function () {
   sidebarEl.classList.toggle("hidden");
 });
+document.addEventListener("touchstart", () => {
+  passive: true;
+});
