@@ -11,3 +11,8 @@ exitEl.addEventListener("click", function () {
 document.addEventListener("touchstart", () => {
   passive: true;
 });
+
+let userNameEl = document.getElementById("user-name-el");
+userNameEl.textContent = "khairi";
+
+let;
