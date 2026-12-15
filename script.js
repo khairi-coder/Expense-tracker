@@ -14,5 +14,3 @@ document.addEventListener("touchstart", () => {
 
 let userNameEl = document.getElementById("user-name-el");
 userNameEl.textContent = "khairi";
-
-let;
