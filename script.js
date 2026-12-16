@@ -12,5 +12,29 @@ document.addEventListener("touchstart", () => {
   passive: true;
 });
 
-let userNameEl = document.getElementById("user-name-el");
+const userNameEl = document.getElementById("user-name-el");
 userNameEl.textContent = "khairi";
+
+let money = 100000;
+let money2 = 50000;
+const incomeEl = document.getElementById("income-el");
+
+const currencyConverter = new Intl.NumberFormat("en-NG", {
+  style: "currency",
+  currency: "NGN",
+});
+
+let formattedMoney = currencyConverter.format(money);
+incomeEl.textContent = formattedMoney;
+
+formattedMoney = currencyConverter.format(money2);
+const expenseEl = document.getElementById("expense-el");
+expenseEl.textContent = formattedMoney;
+
+const balance = money - money2;
+formattedMoney = currencyConverter.format(balance);
+const availableEl = document.getElementById("Available-el");
+availableEl.textContent = formattedMoney;
+
+const totalBalance = document.getElementById("total-balance");
+totalBalance.textContent = formattedMoney;
