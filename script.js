@@ -15,6 +15,20 @@ document.addEventListener("touchstart", () => {
 const userNameEl = document.getElementById("user-name-el");
 userNameEl.textContent = "khairi";
 
+const dashboardBtn = document.getElementById("dashboard-btn");
+const homeBtn = document.getElementById("home-btn");
+dashboardBtn.addEventListener("click", function () {
+  dashboard.classList.remove("hidden");
+  home.classList.add("hidden");
+  sidebarEl.classList.add("hidden");
+});
+
+homeBtn.addEventListener("click", function () {
+  home.classList.remove("hidden");
+  dashboard.classList.add("hidden");
+  sidebarEl.classList.add("hidden");
+});
+
 let money = 100000;
 let money2 = 50000;
 const incomeEl = document.getElementById("income-el");

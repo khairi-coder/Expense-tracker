@@ -8,10 +8,10 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 
-<body class="flex w-full h-30 bg-[url('/images/background.png')] bg-cover bg-center bg-no-repeat">
+<body class="flex w-full bg-purple-950">
 
   <aside id="sidebar-el"
-    class="bg-purple-700 shadow-2xs shadow-purple-500 h-dvh overflow-y-auto  p-3 hidden md:block fixed top-0 inset-y-0 z-40 translate-x-0">
+    class="bg-purple-700 md:w-64 w-full shadow-2xs shadow-purple-500 h-dvh  p-3 hidden md:block fixed top-0 inset-y-0 z-40 translate-x-0">
     <!--sidebar-->
     <header>
       <button id="exit-el" class="md:hidden"><img src="icon/x.png" alt="Exit button" class="m-2 w-10"></button>
@@ -21,91 +21,110 @@
     <nav>
       <ul class="p-2">
         <li>
-          <a href="#dashboard" class="text-2xl my-2 py-2 flex items-center gap-1 font-bold font-sans">
+          <button id="home-btn" class="text-2xl my-2 py-2 flex items-center gap-1 font-bold font-sans">
+            <img src="icon/house.png" alt="" class="w-10 h-10" />
+            Home
+          </button>
+        </li>
+
+        <li>
+          <button id="dashboard-btn" class="text-2xl my-2 py-2 flex items-center gap-1 font-bold font-sans">
             <img src="icon/layout-grid.png" alt="" class="w-10 h-10" />
             DashBoard
-          </a>
+          </button>
         </li>
 
         <li>
-          <a href="#transaction" class="text-2xl py-2 font-bold font-sans flex items-center gap-1">
+          <button class="text-2xl py-2 font-bold font-sans flex items-center gap-1">
             <img src="icon/arrow-left-right.png" alt="" class="w-10 h-10" />
             Transaction
-          </a>
+          </button>
         </li>
 
         <li>
-          <a href="#payment" class="text-2xl my-2 py-2 font-bold font-sans flex items-center gap-1">
+          <button class="text-2xl my-2 py-2 font-bold font-sans flex items-center gap-1">
             <img src="icon/wallet-cards.png" alt="" class="w-10 h-10" />
             Payment
-          </a>
+          </button>
         </li>
 
         <li>
-          <a href="#" class="text-2xl py-2 font-bold font-sans flex items-center gap-1">
+          <button class="text-2xl py-2 font-bold font-sans flex items-center gap-1">
             <img src="icon/circle-user.png" alt="" class="w-10 h-10" />
             Profile
-          </a>
+          </button>
         </li>
       </ul>
     </nav>
   </aside>
 
-  <main class="md:ml-52">
+  <main class="md:ml-52 w-full">
     <header>
       <!--Hamburger menu-->
       <button type="button" id="menu-el" aria-label="toggle sidebar"><img src="icon/menu.png" alt=""
           class="m-5 md:hidden hover:bg-purple-600 active:bg-purple-700 focus:bg-purple-600 visited:bg-sky-800 w-10"></button>
     </header>
     <!--Main dashboard content-->
-    <section id="home-el" class="p-2 md:p-5">
+    <section id="home" class="p-2 md:px-20">
       <button class="text-purple-950 font-bold px-2 bg-purple-300 rounded-full mx-2">welcome to wise
         tracker</button>
-      <h1 class="text-5xl md:text-6xl md:pt-3 font-extrabold font-sans">welcome to <br> <span
-          class="text-purple-900">wise
+      <h1 class="text-5xl md:text-6xl md:pt-3 font-extrabold font-sans text-white">welcome to <br> <span
+          class="text-purple-500">wise
           Tracking</span></h1>
 
-      <p class="py-5 font-bold">Where your expenses are managed <br> so you dont need to go through stress</p>
-      <div class="flex justify-center">
+      <p class="py-5 font-bold text-white">Where your expenses are managed <br> so you dont need to go through
+        stress</p>
+      <div class="flex justify-center items-center mb-5">
         <a href="#" class="bg-purple-800 py-2 px-10 rounded-full text-white font-extrabold text-center">Start
           Tracking</a>
       </div>
+
+      <div class="bg-purple-900">
+        <img src="images/wise_tracking_chart_graphic.png" alt="chart">
+        <img src="images/wise_tracking_monthly_chart.png" alt="monthly-chart">
+      </div>
     </section>
-
-    <div class="bg-purple-900">
-      <img src="images/wise_tracking_chart_graphic.png" alt="chart">
-      <img src="images/wise_tracking_monthly_chart.png" alt="monthly-chart">
-    </div>
-
     <!--DashBoard-->
-    <section id="dashboard-el" class="bg-purple-500 p-2 font-bold md:p-5">
+    <section id="dashboard" class="hidden bg-purple-500 p-2 font-bold md:px-20">
       <h1 id="welcome-el" class="text-purple-900 font-extrabold text-3xl">Welcome Back <br> <span id="user-name-el"
           class="text-5xl text-purple-950"></span></h1>
       <p class="font-bold text-purple-800">Track your expenses reach your goal</p>
 
-      <div id="card1-el" class="bg-purple-950 rounded-2xl mx-10 my-3 p-5">
-        <p class="text-purple-300 text-2xl">Total Balance</p>
-        <p id="total-balance" class="text-purple-300 p-2 text-3xl"></p>
+      <div id="card1-el" class="bg-purple-950 rounded-2xl mx-10 my-3 p-5 ">
+        <p class="text-purple-300 px-2">Total Balance</p>
+        <p id="total-balance" class="text-purple-300 p-2 text-2xl border-b"></p>
+        <div class="text-purple-300 flex justify-between pt-5">
+          <div>
+            <p>Income</p>
+            <p id="income-el"></p>
+          </div>
+
+          <div>
+            <p>Expense</p>
+            <p id="expense-el"></p>
+          </div>
+
+        </div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div class="bg-purple-300 p-5 rounded-2xl text-purple-950">
-          <p>Total income</p>
-          <p id="income-el" class="p-2 text-2xl"></p>
-        </div>
-
-        <div class="bg-purple-300 p-5 rounded-2xl text-purple-950">
-          <p>Total Expense</p>
-          <p id="expense-el" class="p-2 text-2xl"></p>
-        </div>
-
-        <div class="bg-purple-300 my-3 p-5 md:col-span-2 rounded-2xl text-purple-950">
-          <p>Available Balance</p>
-          <p id="Available-el" class="p-2 text-2xl"></p>
-        </div>
 
 
+      <div class="bg-purple-300 my-3 p-5 rounded-2xl text-purple-950">
+        <p>Available Balance</p>
+        <p id="Available-el" class="p-2 text-2xl"></p>
       </div>
+
+      <section>
+        <h2 class="uppercase text-center font-extrabold text-2xl">Recent Transaction</h2>
+        <ul class="flex justify-between bg-purple-800 rounded-2xl font-bold p-5 m-2">
+          <div>
+            <li class="text-3xl">Transport</li>
+            <p>Expense . 19 Dec</p>
+          </div>
+          <p id="transaction-amount" class="text-red-600 text-3xl">200</p>
+        </ul>
+      </section>
+
     </section>
 
   </main>
