@@ -12,7 +12,7 @@
 
   <aside id="sidebar-el"
     class="bg-purple-700 md:w-64 w-full shadow-2xs shadow-purple-500 h-dvh  p-3 hidden md:block fixed top-0 inset-y-0 z-40 translate-x-0">
-    <!--sidebar-->
+
     <header>
       <button id="exit-el" class="md:hidden"><img src="icon/x.png" alt="Exit button" class="m-2 w-10"></button>
     </header>
@@ -35,7 +35,7 @@
         </li>
 
         <li>
-          <button class="text-2xl py-2 font-bold font-sans flex items-center gap-1">
+          <button id="transaction-btn" class="text-2xl py-2 font-bold font-sans flex items-center gap-1">
             <img src="icon/arrow-left-right.png" alt="" class="w-10 h-10" />
             Transaction
           </button>
@@ -60,11 +60,11 @@
 
   <main class="md:ml-52 w-full">
     <header>
-      <!--Hamburger menu-->
+
       <button type="button" id="menu-el" aria-label="toggle sidebar"><img src="icon/menu.png" alt=""
           class="m-5 md:hidden hover:bg-purple-600 active:bg-purple-700 focus:bg-purple-600 visited:bg-sky-800 w-10"></button>
     </header>
-    <!--Main dashboard content-->
+
     <section id="home" class="p-2 md:px-20">
       <button class="text-purple-950 font-bold px-2 bg-purple-300 rounded-full mx-2">welcome to wise
         tracker</button>
@@ -75,8 +75,9 @@
       <p class="py-5 font-bold text-white">Where your expenses are managed <br> so you dont need to go through
         stress</p>
       <div class="flex justify-center items-center mb-5">
-        <a href="#" class="bg-purple-800 py-2 px-10 rounded-full text-white font-extrabold text-center">Start
-          Tracking</a>
+        <button id="tracking-btn"
+          class="bg-purple-800 py-2 px-10 rounded-full text-white font-extrabold text-center">Start
+          Tracking</button>
       </div>
 
       <div class="bg-purple-900">
@@ -84,7 +85,7 @@
         <img src="images/wise_tracking_monthly_chart.png" alt="monthly-chart">
       </div>
     </section>
-    <!--DashBoard-->
+
     <section id="dashboard" class="hidden bg-purple-500 p-2 font-bold md:px-20">
       <h1 id="welcome-el" class="text-purple-900 font-extrabold text-3xl">Welcome Back <br> <span id="user-name-el"
           class="text-5xl text-purple-950"></span></h1>
@@ -107,24 +108,77 @@
         </div>
       </div>
 
-
-
       <div class="bg-purple-300 my-3 p-5 rounded-2xl text-purple-950">
         <p>Available Balance</p>
         <p id="Available-el" class="p-2 text-2xl"></p>
       </div>
 
       <section>
-        <h2 class="uppercase text-center font-extrabold text-2xl">Recent Transaction</h2>
-        <ul class="flex justify-between bg-purple-800 rounded-2xl font-bold p-5 m-2">
-          <div>
-            <li class="text-3xl">Transport</li>
-            <p>Expense . 19 Dec</p>
-          </div>
-          <p id="transaction-amount" class="text-red-600 text-3xl">200</p>
+        <h2 class="uppercase text-center font-extrabold text-2xl p-2">Recent Transaction</h2>
+
+        <ul id="recent-transaction" class="bg-purple-800 p-2 m-2 text-2xl text-center rounded-2xl font-bold">
+
         </ul>
       </section>
+    </section>
 
+    <section id="transaction" class="text-white m-auto w-full">
+      <form action="">
+        <fieldset class="font-bold flex flex-col justify-center bg-purple-500 py-5">
+          <h1 class="font-extrabold text-2xl font-serif text-center">Add Transaction</h1>
+          <label for="description" class="text-2xl py-1 px-4">Description</label>
+          <input type="text" class="bg-white rounded text-black p-2 my-1 mx-4 w-3/4" placeholder="e.g. Groceries">
+
+          <label for="amount" class="text-2xl py-1 px-4">Amount</label>
+          <input type="text" name="amount" id="amount" class="bg-white text-black p-2 my-1 mx-4 w-3/4"
+            placeholder="Enter Amount">
+
+          <label for="type" class="text-2xl py-1 px-4">Type</label>
+          <input type="text" name="income" id="income" class="bg-white text-black w-3/4 p-2 my-2 mx-4"
+            placeholder="Income">
+          <input type="text" name="expense" id="expense" class="bg-white text-black w-3/4 p-2 mx-4"
+            placeholder="Expense">
+
+          <label for="categories" class="text-2xl py-1 px-4">categories</label>
+          <select name="categories" id="categories" class="
+    w-full max-w-xs border-2 border-purple-300 bg-white mx-4 px-4 py-2 text-purple-950
+    [appearance:base-select]
+    [&::picker(select)]:[appearance:base-select]
+    [&::picker(select)]:w-[anchor-size(width)]
+    [&::picker(select)]:max-h-56
+    [&::picker(select)]:mt-1
+    [&::picker(select)]:rounded-lg
+    [&::picker(select)]:border
+    [&::picker(select)]:border-purple-300
+    [&::picker(select)]:bg-white
+    [&::picker(select)]:p-1
+    [&::picker(select)]:shadow-xl
+    *:rounded-md *:px-3 *:py-2 *:text-purple-950
+    *:hover:bg-purple-100
+    *:focus-visible:bg-purple-100
+    *:checked:bg-purple-700
+    *:checked:text-white">
+            <option value="food">Food</option>
+            <option value="transport">Transport</option>
+            <option value="shopping">Shopping</option>
+            <option value="bill">Bills</option>
+            <option value="education">Education</option>
+            <option value="health">Health</option>
+            <option value="entertainment">Entertainment</option>
+            <option value="other">Others</option>
+          </select>
+
+          <label for="date" class="text-2xl px-4">Date</label>
+          <input type="date" class="bg-white text-black w-3/4 my-2 mx-4">
+        </fieldset>
+        <div class="flex items-center justify-center m-5">
+          <button type="submit" class="bg-purple-700 py-2 px-15 rounded text-purple-100 font-extrabold font-serif">Add
+            Transaction</button>
+        </div>
+      </form>
+
+
+      </form>
     </section>
 
   </main>

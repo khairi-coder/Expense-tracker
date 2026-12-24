@@ -14,6 +14,9 @@ userNameEl.textContent = "khairi";
 
 const dashboardBtn = document.getElementById("dashboard-btn");
 const homeBtn = document.getElementById("home-btn");
+const dashboard = document.getElementById("dashboard");
+const home = document.getElementById("home");
+
 dashboardBtn.addEventListener("click", function () {
   dashboard.classList.remove("hidden");
   home.classList.add("hidden");
@@ -22,6 +25,15 @@ dashboardBtn.addEventListener("click", function () {
 
 homeBtn.addEventListener("click", function () {
   home.classList.remove("hidden");
+  dashboard.classList.add("hidden");
+  sidebarEl.classList.add("hidden");
+});
+
+const transactionBtn = document.querySelector("#transaction-btn");
+const transaction = document.querySelector("#transaction");
+transactionBtn.addEventListener("click", function () {
+  transaction.classList.remove("hidden");
+  home.classList.add("hidden");
   dashboard.classList.add("hidden");
   sidebarEl.classList.add("hidden");
 });
@@ -49,3 +61,15 @@ availableEl.textContent = formattedMoney;
 
 const totalBalance = document.getElementById("total-balance");
 totalBalance.textContent = formattedMoney;
+
+const groceries = 5000;
+formattedMoney = currencyConverter.format(groceries);
+
+const recentTransaction = document.querySelector("#recent-transaction");
+const li = document.createElement("li");
+li.textContent = `Groceries - ${formattedMoney}`;
+recentTransaction.appendChild(li);
+
+const li2 = document.createElement("li");
+li2.textContent = `Transport - ${formattedMoney}`;
+recentTransaction.appendChild(li2);
