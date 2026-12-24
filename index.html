@@ -40,20 +40,6 @@
             Transaction
           </button>
         </li>
-
-        <li>
-          <button class="text-2xl my-2 py-2 font-bold font-sans flex items-center gap-1">
-            <img src="icon/wallet-cards.png" alt="" class="w-10 h-10" />
-            Payment
-          </button>
-        </li>
-
-        <li>
-          <button class="text-2xl py-2 font-bold font-sans flex items-center gap-1">
-            <img src="icon/circle-user.png" alt="" class="w-10 h-10" />
-            Profile
-          </button>
-        </li>
       </ul>
     </nav>
   </aside>
@@ -122,25 +108,24 @@
       </section>
     </section>
 
-    <section id="transaction" class="text-white m-auto w-full">
+    <section id="transaction" class="text-white hidden m-auto w-full">
       <form action="">
         <fieldset class="font-bold flex flex-col justify-center bg-purple-500 py-5">
           <h1 class="font-extrabold text-2xl font-serif text-center">Add Transaction</h1>
           <label for="description" class="text-2xl py-1 px-4">Description</label>
-          <input type="text" class="bg-white rounded text-black p-2 my-1 mx-4 w-3/4" placeholder="e.g. Groceries">
+          <input id="description" type="text" class="bg-white rounded text-black p-2 my-1 mx-4 w-3/4"
+            placeholder="e.g. Groceries">
 
           <label for="amount" class="text-2xl py-1 px-4">Amount</label>
-          <input type="text" name="amount" id="amount" class="bg-white text-black p-2 my-1 mx-4 w-3/4"
-            placeholder="Enter Amount">
+          <input type="text" id="amount" class="bg-white text-black p-2 my-1 mx-4 w-3/4" placeholder="Enter Amount">
 
           <label for="type" class="text-2xl py-1 px-4">Type</label>
-          <input type="text" name="income" id="income" class="bg-white text-black w-3/4 p-2 my-2 mx-4"
+          <input type="text" name="income" id="type" class="bg-white text-black w-3/4 p-2 my-2 mx-4"
             placeholder="Income">
-          <input type="text" name="expense" id="expense" class="bg-white text-black w-3/4 p-2 mx-4"
-            placeholder="Expense">
+          <input type="text" name="expense" id="type" class="bg-white text-black w-3/4 p-2 mx-4" placeholder="Expense">
 
           <label for="categories" class="text-2xl py-1 px-4">categories</label>
-          <select name="categories" id="categories" class="
+          <select id="categories" class="
     w-full max-w-xs border-2 border-purple-300 bg-white mx-4 px-4 py-2 text-purple-950
     [appearance:base-select]
     [&::picker(select)]:[appearance:base-select]
@@ -169,7 +154,7 @@
           </select>
 
           <label for="date" class="text-2xl px-4">Date</label>
-          <input type="date" class="bg-white text-black w-3/4 my-2 mx-4">
+          <input type="date" id="date" class="bg-white text-black w-3/4 my-2 mx-4">
         </fieldset>
         <div class="flex items-center justify-center m-5">
           <button type="submit" class="bg-purple-700 py-2 px-15 rounded text-purple-100 font-extrabold font-serif">Add

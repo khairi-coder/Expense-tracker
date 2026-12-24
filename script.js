@@ -38,6 +38,11 @@ transactionBtn.addEventListener("click", function () {
   sidebarEl.classList.add("hidden");
 });
 
+const trackingBtn = document.querySelector("#tracking-btn");
+trackingBtn.addEventListener("click", function () {
+  transactionBtn.click();
+});
+
 let money = 100000;
 let money2 = 50000;
 const incomeEl = document.getElementById("income-el");
