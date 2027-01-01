@@ -24,7 +24,7 @@ SpendWise is a simple and intuitive expense tracker designed to help users recor
 
 Clone the repository:
 
-    git clone YOUR_REPOSITORY_URL
+    git clone 
 
 Navigate into the project directory:
 
