@@ -1,66 +1,99 @@
-# SpendWise
+# SpendWise – Expense Tracker
 
-SpendWise is a simple and intuitive expense tracker designed to help users record their income and expenses, monitor their balance, and keep track of their financial activity.
+SpendWise is a responsive expense tracking web application that helps users record income and expenses, monitor their balance, and view recent transactions.
 
-## Features
+I built this project to practise my JavaScript skills while creating something useful for everyday financial management.
 
-- **Dashboard:** View total income, total expenses, and available balance.
-- **Add Transactions:** Record income and expenses with a description, amount, category, and date.
-- **Transaction Types:** Identify whether a transaction is income or an expense.
-- **Recent Transactions:** View recently recorded financial activities.
-- **Dynamic Updates:** Dashboard figures update when new transactions are added.
-- **Responsive Design:** Designed to work across different screen sizes.
+# Live Demo
 
-## Built With
+https://khairi-coder.github.io/Expense-tracker/
 
-- HTML5
-- Tailwind CSS
-- JavaScript
-- Vite
-- Claude AI – AI-assisted coding and problem-solving.
-- ChatGPT – Project planning, debugging guidance, and learning support.
+# Features
 
-## Getting Started
+* Add income and expense transactions.
+* Enter a transaction description, amount, category and date.
+* View total income and total expenses.
+* Automatically calculate the available balance.
+* View recently added transactions.
+* Navigate between the home, dashboard and transaction sections.
+* Responsive sidebar navigation.
+* Display monetary values in Nigerian naira (₦).
 
-Clone the repository:
+# Technologies Used
 
-```bash
-git clone [https://github.com/khairi-coder/Expense-tracker.git](https://github.com/khairi-coder/Expense-tracker.git)
+* HTML
+* Tailwind CSS
+* JavaScript
+* Vite
 
-Navigate into the project directory:
+# How It Works
 
-    cd SpendWise
+Users can add a transaction through the transaction form. After submitting the form, the application stores the transaction in a JavaScript array.
 
-Install dependencies:
+The dashboard then updates the income, expenses and available balance automatically.
 
-    npm install
+Available Balance = Total Income − Total Expenses
 
-Start the development server:
+# Installation
 
-    npm run dev
+To run the project locally:
 
-## What I Learned
+1. Clone the repository.
 
-Building SpendWise helped me practise:
+git clone https://github.com/khairi-coder/Expense-tracker.git
 
-- DOM manipulation
-- Event listeners
-- Arrays and objects
-- Form handling
-- Working with user input
-- Dynamic content rendering
-- Currency formatting
+2. Open the project folder.
 
-## Project Purpose
+cd Expense-tracker
 
-SpendWise was created to make tracking everyday financial activity easier by bringing transaction recording and balance monitoring into one simple interface.
+3. Install the dependencies.
 
-## Future Improvements
+npm install
 
-- Persistent transaction storage
-- Transaction editing and deletion
-- Transaction filtering
+4. Start the development server.
 
----
+npm run dev
 
-**SpendWise — Take control of your spending, one transaction at a time.**
+5. Open the local URL displayed in the terminal.
+
+# What I Learned
+
+While building this project, I practised:
+
+* JavaScript variables and functions.
+* DOM manipulation.
+* Event listeners.
+* Arrays and objects.
+* Array methods such as forEach().
+* Form handling and user input.
+* Conditional statements.
+* Currency formatting using Intl.NumberFormat.
+* Responsive design with Tailwind CSS.
+* Deploying a web application.
+
+# Challenges
+
+One of the challenges I faced was updating the dashboard whenever a new transaction was added. Which am hoping to update it now it still under development.
+
+I also worked on making the sidebar responsive and resolving deployment issues with Vite and GitHub Pages. Which I had to learn how addevent listener works.
+
+# Future Improvements
+
+* Add persistent storage using localStorage.
+* Allow users to edit transactions.
+* Allow users to delete transactions.
+* Add transaction filtering.
+* Include spending charts and summaries.
+* Improve input validation.
+
+# AI Assistance
+
+I used ChatGPT and Claude for learning support, debugging and project guidance during development.
+
+# Author
+
+Khairi
+
+# Repository
+
+Expense Tracker GitHub Repository
