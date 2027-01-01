@@ -24,7 +24,8 @@ SpendWise is a simple and intuitive expense tracker designed to help users recor
 
 Clone the repository:
 
-    git clone 
+```bash
+git clone [https://github.com/khairi-coder/Expense-tracker.git](https://github.com/khairi-coder/Expense-tracker.git)
 
 Navigate into the project directory:
 
